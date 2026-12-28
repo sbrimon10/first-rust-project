@@ -1,6 +1,6 @@
 import { Head } from '@inertiajs/react';
 import { Link } from '@inertiajs/react';
-import AppLayout from '@/layouts/AppLayout';
+import PublicLayout from '@/layouts/PublicLayout';
 
 interface Portfolio {
     id: number;
@@ -18,7 +18,7 @@ interface Props {
 
 export default function PortfolioShow({ portfolio }: Props) {
     return (
-        <AppLayout>
+        <PublicLayout>
             <Head title={`${portfolio.title} — DevPortfolio`} />
 
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -36,12 +36,12 @@ export default function PortfolioShow({ portfolio }: Props) {
                                 {portfolio.subtitle}
                             </p>
                         )}
-                        <h1 className="text-3xl font-bold tracking-tight mb-4">{portfolio.title}</h1>
-                        <p className="text-lg text-[#706f6c] leading-relaxed">{portfolio.description}</p>
+                        <h1 className="text-3xl font-serif font-bold tracking-tight mb-4">{portfolio.title}</h1>
+                        <p className="text-lg text-[#64748b] leading-relaxed">{portfolio.description}</p>
                     </div>
 
                     {portfolio.body && (
-                        <div className="text-[#706f6c] leading-relaxed mb-8 max-w-none whitespace-pre-wrap">
+                        <div className="text-[#64748b] leading-relaxed mb-8 max-w-none whitespace-pre-wrap">
                             {portfolio.body}
                         </div>
                     )}
@@ -63,6 +63,6 @@ export default function PortfolioShow({ portfolio }: Props) {
                     </div>
                 </article>
             </div>
-        </AppLayout>
+        </PublicLayout>
     );
 }
